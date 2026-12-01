@@ -1,6 +1,6 @@
 {% set name = "voxel51-eta" %}
 {% set version = "0.17.0" %}
-{% set python_min = "3.9" %}
+{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -48,6 +48,8 @@ requirements:
     - tzlocal
     - urllib3
     - opencv <5,>=4.1
+    - brotli >=1.2.0
+    - paramiko
 
 test:
   imports:
