@@ -3,7 +3,6 @@ schema_version: 1
 context:
   name: voxel51-eta
   version: "0.17.0"
-  python_min: "3.11"
 
 package:
   name: ${{ name|lower }}
